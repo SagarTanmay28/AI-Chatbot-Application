@@ -1,0 +1,40 @@
+{
+  "name": "ai-chatbot-application",
+  "version": "1.0.0",
+  "description": "A full-stack AI chatbot application built with Express, EJS, MongoDB, Socket.IO, and Gemini.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"No tests configured\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SagarTanmay28/AI-Chatbot-Application.git"
+  },
+  "keywords": [
+    "chatbot",
+    "express",
+    "socketio",
+    "gemini",
+    "mongodb"
+  ],
+  "author": "SagarTanmay28",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SagarTanmay28/AI-Chatbot-Application/issues"
+  },
+  "homepage": "https://github.com/SagarTanmay28/AI-Chatbot-Application#readme",
+  "dependencies": {
+    "@google/genai": "^1.13.0",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.0",
+    "socket.io": "^4.8.1"
+  }
+}
