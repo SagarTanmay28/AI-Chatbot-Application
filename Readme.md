@@ -118,8 +118,8 @@ npm install
 Create a `.env` file in the project root:
 
 ```
-PORT=3000
-MONGO_URI=mongodb://localhost:27017/cohort-project
+PORT=port_number
+MONGO_URI=mongodb_url
 SESSION_SECRET=your_session_secret
 LLM_ENDPOINT=http://localhost:11434
 ```
